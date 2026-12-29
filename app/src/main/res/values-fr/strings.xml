@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="bmi_title">BMI Calculator</string>
+    <string name="bmi_subtitle">Check your Body Mass Index &amp; healthy weight range</string>
+
+    <string name="unit_metric">Metric (kg, cm)</string>
+    <string name="unit_imperial">Imperial (lbs, in)</string>
+
+    <string name="hint_weight">Weight</string>
+    <string name="hint_height">Height</string>
+    <string name="suffix_kg">kg</string>
+    <string name="suffix_cm">cm</string>
+    <string name="suffix_lbs">lbs</string>
+    <string name="suffix_in">in</string>
+
+    <string name="btn_calculate">Calculate BMI</string>
+    <string name="btn_reset">Reset</string>
+
+    <string name="result_header">Your BMI Result</string>
+    <string name="result_unit">kg/m²</string>
+    <string name="scale_min">15</string>
+    <string name="scale_under">18.5</string>
+    <string name="scale_normal">25.0</string>
+    <string name="scale_over">30.0</string>
+    <string name="scale_max">40+</string>
+
+    <string name="healthy_range_metric">Healthy weight for %.0f cm: %.1f – %.1f kg</string>
+    <string name="healthy_range_imperial">Healthy weight for %.0f in: %.1f – %.1f lbs</string>
+
+    <string name="category_underweight">Underweight</string>
+    <string name="category_normal">Normal Weight</string>
+    <string name="category_overweight">Overweight</string>
+    <string name="category_obese">Obese</string>
+
+    <string name="advice_underweight">Your BMI is below the recommended range. Consider nutrient-dense meals and consulting a healthcare professional.</string>
+    <string name="advice_normal">Great job! Your BMI is within the healthy range. Keep up a balanced diet and regular physical activity.</string>
+    <string name="advice_overweight">Your BMI is slightly above the healthy range. Regular exercise and mindful nutrition can help bring it into balance.</string>
+    <string name="advice_obese">Your BMI falls in the obese range. Consider speaking with a healthcare provider for a personalized wellness plan.</string>
+
+    <string name="legend_title">BMI Categories Reference</string>
+    <string name="legend_underweight_range">&lt; 18.5</string>
+    <string name="legend_normal_range">18.5 – 24.9</string>
+    <string name="legend_overweight_range">25.0 – 29.9</string>
+    <string name="legend_obese_range">≥ 30.0</string>
+
+    <string name="error_empty_weight">Please enter your weight</string>
+    <string name="error_invalid_weight">Enter a valid weight greater than 0</string>
+    <string name="error_empty_height">Please enter your height</string>
+    <string name="error_invalid_height">Enter a valid height greater than 0</string>
+
+    <!-- Login Screen -->
+    <string name="login_badge_text">BMI</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to access your BMI Health Tracker</string>
+    <string name="login_hint_username">Username</string>
+    <string name="login_hint_password">Password</string>
+    <string name="login_remember_me">Remember me</string>
+    <string name="login_btn_sign_in">Sign In</string>
+    <string name="login_btn_clear">Clear</string>
+    <string name="login_error_empty_username">Please enter your username</string>
+    <string name="login_error_empty_password">Please enter your password</string>
+    <string name="login_error_short_password">Password must be at least 4 characters</string>
+    <string name="login_success_welcome">Welcome, %s!</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About Me</string>
+    <string name="about_name">Đặng Lê Nhật Khoa</string>
+    <string name="about_student_id">K244111464</string>
+    <string name="about_class">K24411TE</string>
+    <string name="about_label_name">Full Name</string>
+    <string name="about_label_mssv">Student ID (MSSV)</string>
+    <string name="about_label_class">Class</string>
+    <string name="about_label_app">Project</string>
+    <string name="about_app_value">BMI Health Tracker (v1.0)</string>
+    <string name="about_bio">Mobile Application Development student passionate about clean UI/UX and Android engineering.</string>
+    <string name="about_btn_back">Back to BMI Calculator</string>
+    <string name="about_avatar_desc">Avatar of Đặng Lê Nhật Khoa</string>
+    <string name="btn_about">About</string>
+    <string name="str_calculator_application">calculatrice</string>
+    <string name="str_dependents">NOMBRE DE PERSONNES À CHARGE</string>
+    <string name="str_tax_details">DÉTAILS :</string>
+    <string name="str_close">Close</string>
+    <string name="str_amount_tax_app">Application impôt sur le salaire</string>
+    <string name="str_salary">SALAIRE (millions VND/mois)</string>
+    <string name="str_net_salary">SALAIRE NET :</string>
+    <string name="str_tax_amount">Montant de l\'impôt :</string>
+    <string name="str_ask_for_close">Voulez-vous vraiment quitter ?</string>
+    <string name="str_say_yes">OUI</string>
+    <string name="str_say_no">NON</string>
+</resources>
